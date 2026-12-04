@@ -20,12 +20,3 @@
 <p align="center">
   <img src="divider.svg" width="100%"/>
 </p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=cllxswq&show_icons=true&hide_border=true&bg_color=3b1d0a&title_color=ffd23f&icon_color=ff9f1c&text_color=fff3b0" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cllxswq&layout=compact&hide_border=true&bg_color=3b1d0a&title_color=ffd23f&text_color=fff3b0" height="160"/>
-</p>
-
-<p align="center">
-  <img src="divider.svg" width="100%"/>
-</p>
