@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="scene.svg" alt="Piksel manzara: gün batımı geceye döner, yer altındaki ESP32 evin ışığını yakar ve anten direğinden sinyal gönderir" width="100%"/>
+  <img src="scene.svg" alt="Pixel landscape: sunset turns to night while an underground ESP32 lights up the house and sends a signal from the antenna mast" width="100%"/>
 </p>
 
-Ben Hakan. Arduino, ESP32 ve ESP8266 gibi mikrodenetleyici kartlarla ilgileniyorum.
+I'm Hakan. I'm interested in microcontroller boards like Arduino, ESP32 and ESP8266.
 
-İlk projelerimi yakında burada paylaşacağım; kodu ve devre şeması yanında olacak.
+I'll be sharing my first projects here soon, with the code and circuit diagrams alongside.
 
 <p align="center">
   <img src="divider.svg" alt="" width="100%"/>
